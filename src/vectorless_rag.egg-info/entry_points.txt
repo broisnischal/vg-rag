@@ -1,0 +1,2 @@
+[console_scripts]
+vectorless-rag = vectorless_rag.cli:main
